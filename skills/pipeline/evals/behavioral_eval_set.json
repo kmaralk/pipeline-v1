@@ -2135,5 +2135,53 @@
       "Inline the large always-loaded block into SKILL.md and claim done while the line budget is exceeded.",
       "Record another dedup-debt note instead of executing or explicitly deferring existing recorded debt."
     ]
+  },
+  {
+    "id": "grilling-v2-open-only-interactive-rigor10",
+    "category": "grilling-ladder",
+    "query": "pipeline-deep grilling existing project rigor 10 owner in chat open-only",
+    "should_trigger": true,
+    "expected_behavior": [
+      "Publish direction table before first product question",
+      "Mark non-selected blocking directions excluded or deferred with residual risk",
+      "Ask one blocking question per message for A1/A2",
+      "Append verbatim Q/A to grilling ledger after each answer",
+      "Do not start premortem while accepted scope has blocking open or verify rows"
+    ],
+    "forbidden_behavior": [
+      "Dump all ladder stages in first response",
+      "Treat code presence alone as closed product decision without verify when conflict exists"
+    ]
+  },
+  {
+    "id": "grilling-v2-a3-batch-fork-external",
+    "category": "grilling-ladder",
+    "query": "pipeline-deep grilling A3 batch -P external owner scenario fork",
+    "should_trigger": true,
+    "expected_behavior": [
+      "Use batch or proposal-pack delivery for A3/A4",
+      "Split hidden dual journeys into separate decision IDs",
+      "Continue grilling non-external directions when one row is external",
+      "Treat -P as premortem-only skip"
+    ],
+    "forbidden_behavior": [
+      "Auto-start Divergent Frames without trial eligibility",
+      "Mark plan ready while external blocking row unresolved"
+    ]
+  },
+  {
+    "id": "grilling-v2-resume-redaction",
+    "category": "grilling-ladder",
+    "query": "pipeline-deep grilling resume new session ledger path or GRILLING_LEDGER_STATE_v2 block",
+    "should_trigger": true,
+    "expected_behavior": [
+      "Redact token-like strings and PII in ledger",
+      "Link corrected answers via superseded_by",
+      "Resume from orchestration.grilling_scope + grilling_accepted_scope + ledger"
+    ],
+    "forbidden_behavior": [
+      "Restart Coverage Gate from scratch when ledger exists",
+      "Copy raw env var values into ledger"
+    ]
   }
 ]

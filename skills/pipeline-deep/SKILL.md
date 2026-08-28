@@ -11,6 +11,8 @@ Discovered tasks and run-control inheritance: read `skills/pipeline/references/r
 
 Premortem plan review: read `skills/pipeline/references/premortem-plan-review.md` before accepting a medium/high-risk spec, plan, or autonomous/Codex-heavy handoff. For deep, run it in Phase 4 before spec approval and before Phase 5 Planning and Handoff. It does not reset the selected `run_control`.
 
+Thinking modes ladder and rigor: read `skills/pipeline/references/thinking-modes.md` before brainstorming, plan grilling, or premortem. Default rigor for deep is 7 unless the user set `/rigor` or `/dushno`; record `orchestration.rigor`, `orchestration.grilling_scope`, and `orchestration.grilling_accepted_scope` alongside other run_control fields. When the owner is in chat for grilling, read §Coverage Gate, §Grilling Delivery By Autonomy, §Revision Entry And Grilling Scope, and create the ledger from `skills/pipeline/references/grilling-decisions-template.md`.
+
 ## Immediate First Response Gate
 
 If either run control is missing, ask both menus in the first response before Phase 0, Phase 1, file reads, branch work, or discovery artifacts:

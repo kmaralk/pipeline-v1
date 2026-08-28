@@ -72,6 +72,9 @@ The shared `pipeline` folder must keep:
 - `references/ai-minimalism.md`;
 - `references/run-control-inheritance.md`;
 - `references/premortem-plan-review.md`;
+- `references/thinking-modes.md`;
+- `references/grilling-decisions-template.md`;
+- `references/divergent-frames.md`;
 - `references/skill-update-intake.md`;
 - `references/source-grounding.md`;
 - `references/review-quality-lenses.md`;
